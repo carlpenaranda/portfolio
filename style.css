@@ -1,0 +1,191 @@
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Increase line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+html {
+    color-scheme: dark;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    
+}
+
+main {
+    /* background: red; */
+    width: 800px;
+    padding-top: 3rem;
+}
+
+.hero-container {
+    /* background: blue; */
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    grid-template-rows: 300px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.information h1 {
+    font-size: 2.55rem;
+    font-weight:400;
+}
+
+.information h1 i {
+    font-size: 1rem;
+    vertical-align: super;
+}
+
+.information p {
+    font-size: 1.125rem;
+}
+.information .location {
+    color: #ccc;
+}
+.socials i {
+    font-size: 1.75rem;
+    color: #fff;
+    margin-right: 0.5rem;
+}
+
+
+
+.hero-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.proedu {
+    /* background: blue;     */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 5rem;
+    font-weight: 400;
+}
+.project h2, .education h2 {
+    font-weight: 500;
+    font-size: 2.225rem;
+    margin-bottom: 1.75rem;
+}
+.my__project {
+    margin-bottom: 1.25rem;
+    color: #fff;
+    position: relative;
+    padding-bottom: 0.25rem;
+}
+.my__project::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    border-bottom: 1px solid gray;
+    width: 50%;
+}
+
+.my__project h3, .my__education h3 {
+    font-weight: 500;
+    margin-bottom: 0.55rem;
+    font-size: 1.35rem;
+}
+
+.my__project a i {
+    color: #fff;
+}
+
+.my__project .description, .my__education .description {
+    margin-bottom: .25rem;
+    font-weight: 500;
+}
+.my__project .tech__stack, .my__education .year {
+    color: #ccc;
+}
+
+
+
+
+
+.education h2 {
+    text-align: right;
+}
+
+
+.my__education {
+    text-align: right;
+    margin-bottom: 1.75rem;
+    position: relative;
+    padding-bottom: 0.25rem;
+}
+
+.my__education::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 50%;
+    border-bottom: 1px solid gray;
+}
+
